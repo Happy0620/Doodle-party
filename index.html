@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Doodle Party</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Patrick Hand', cursive;
+      background-color: #FFF9E6;
+      /* Cream background */
+      overscroll-behavior: none;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #FFF9E6;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #000;
+      border-radius: 4px;
+    }
+
+    /* Hand-drawn styles */
+    .doodle-border {
+      border: 3px solid #000;
+      border-radius: 2% 4% 3% 5% / 4% 3% 5% 2%;
+      box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+    }
+
+    .doodle-border-loose {
+      border: 3px solid #000;
+      border-radius: 5px 20px 8px 18px / 18px 8px 15px 5px;
+      box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+    }
+
+    .doodle-btn {
+      border: 3px solid #000;
+      /* Slight pill shape but irregular */
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+      transition: all 0.1s ease;
+    }
+
+    .doodle-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+    }
+
+    .doodle-input {
+      border: 3px solid #000;
+      /* Irregular rounded rectangle */
+      border-radius: 15px 225px 10px 230px / 230px 15px 225px 10px;
+      outline: none;
+    }
+
+    .doodle-input:focus {
+      border-color: #448AFF;
+    }
+  </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'paper': '#FFF9E6',
+            'ink': '#1a1a1a',
+            'accent-blue': '#AEE2FF',
+            'accent-pink': '#FFC6D9',
+            'accent-green': '#C1E1C1',
+            'accent-yellow': '#FDE68A',
+          },
+          fontFamily: {
+            'hand': ['"Patrick Hand"', 'cursive'],
+          },
+          boxShadow: {
+            'doodle': '4px 4px 0px 0px rgba(0,0,0,1)',
+            'doodle-sm': '2px 2px 0px 0px rgba(0,0,0,1)',
+            'doodle-hover': '2px 2px 0px 0px rgba(0,0,0,1)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/Doodle-party/assets/index-CX44Lqx5.js"></script>
+</head>
+
+<body>
+  <div id="root"></div>
+</body>
+
+</html>
